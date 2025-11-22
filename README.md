@@ -1,4 +1,4 @@
-# 🎓 Student Performance Analytics & Machine Learning
+# 🎓 Student Performance Analysis & Machine Learning
 
 ## 📘 Project Overview
 
@@ -10,7 +10,7 @@ The overall objective is to extract data-driven insights that can support educat
 
 ## 🧩 Problem Statement
 
-Student achievement varies widely across different populations due to factors such as home environment, nutrition, parental education, and preparation habits. Without proper analysis, it is difficult to understand:
+Student achievement varies widely across different populations due to factors such as environment, nutrition, parental education, and preparation habits. Without proper analysis, it is difficult to understand:
 
 - Which groups of students struggle the most  
 - Which attributes influence academic performance  
